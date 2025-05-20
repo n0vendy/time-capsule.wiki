@@ -6,5 +6,8 @@ Goals:
   * Quiz questions answered by user
   * User settings (new quiz questions)
 * Takes email and phone number to send info when ready
-* Privacy policy/end-to-end encryption for user privacy 
+* Privacy policy/end-to-end encryption for user privacy
+
+* Settings page (accessed on home screen) to edit details necessary to send capsule
+
 
