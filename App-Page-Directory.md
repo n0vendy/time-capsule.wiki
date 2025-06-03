@@ -7,6 +7,7 @@ First Time/Settings Page
 * Input for time capsule timeline (With preset ballpark numbers)
   * Start date, end date (year)
   * Consecutive year length
+?? - SQL Database to store user data?
 
 Start Date/Fill out ts quiz
 * Take Picture of self <this is up for debate>
